@@ -1,14 +1,12 @@
-# Unity proje klasörü içindeki ağır/üretilen klasörleri dışla
-Bilioner.Co/[Ll]ibrary/
-Bilioner.Co/[Tt]emp/
-Bilioner.Co/[Oo]bj/
-Bilioner.Co/[Bb]uild/
-Bilioner.Co/[Bb]uilds/
-Bilioner.Co/[Ll]ogs/
-Bilioner.Co/[Uu]ser[Ss]ettings/
-Bilioner.Co/[Mm]emoryCaptures/
+# Visual Studio
+Bilioner.Co/.vs/
+Bilioner.Co/*.csproj
+Bilioner.Co/*.sln
 
-# Genel log ve geçici dosyalar
-*.log
-.DS_Store
-Thumbs.db
+# Unity generated
+Bilioner.Co/UserSettings/
+Bilioner.Co/Library/
+Bilioner.Co/Temp/
+Bilioner.Co/Logs/
+Bilioner.Co/Obj/
+Bilioner.Co/MemoryCaptures/
