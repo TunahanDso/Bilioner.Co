@@ -1,0 +1,14 @@
+# Unity proje klasörü içindeki ağır/üretilen klasörleri dışla
+Bilioner.Co/[Ll]ibrary/
+Bilioner.Co/[Tt]emp/
+Bilioner.Co/[Oo]bj/
+Bilioner.Co/[Bb]uild/
+Bilioner.Co/[Bb]uilds/
+Bilioner.Co/[Ll]ogs/
+Bilioner.Co/[Uu]ser[Ss]ettings/
+Bilioner.Co/[Mm]emoryCaptures/
+
+# Genel log ve geçici dosyalar
+*.log
+.DS_Store
+Thumbs.db
